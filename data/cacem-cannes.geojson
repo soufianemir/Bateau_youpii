@@ -424507,10 +424507,6 @@
                 43.520580499999795
               ],
               [
-                7.0585061,
-                43.520609099999795
-              ],
-              [
                 7.058484,
                 43.52064589999981
               ],
@@ -461253,10 +461249,6 @@
                 43.520580499999795
               ],
               [
-                7.0585061,
-                43.520609099999795
-              ],
-              [
                 7.058484,
                 43.52064589999981
               ],
@@ -466216,7 +466208,7 @@
     "source": "CACEM / Ministère de la Transition écologique",
     "source_url": "https://www.data.gouv.fr/datasets/zones-reglementaires-cacem",
     "resource_url": "https://www.data.gouv.fr/api/1/datasets/r/dd48b545-a1d1-4710-9e56-415b895f5336",
-    "generated_at": "2026-11-23T13:33:30+00:00",
+    "generated_at": "2026-11-30T14:17:47+00:00",
     "license": "Licence Ouverte 2.0",
     "warning": "Les tracés CACEM sont une interprétation. Seuls les textes réglementaires font foi.",
     "layers": {
