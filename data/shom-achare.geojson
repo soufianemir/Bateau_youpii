@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_638c",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7378",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4356,7 +4356,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_638d",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7377",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4401,7 +4401,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_638e",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7376",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4474,7 +4474,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_638f",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7375",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4531,7 +4531,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6390",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7374",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4596,7 +4596,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6391",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7373",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4937,7 +4937,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6392",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7372",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5414,7 +5414,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6393",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7371",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5903,7 +5903,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6394",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-7370",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5980,7 +5980,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6395",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-736f",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8777,7 +8777,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6396",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-736e",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9966,7 +9966,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6397",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-736d",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10039,7 +10039,7 @@
     },
     {
       "type": "Feature",
-      "id": "achare_polygon.fid--328e7f60_1a253300d96_6398",
+      "id": "achare_polygon.fid--22c4aaf9_1a256ee22e3_-736c",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10090,7 +10090,7 @@
   "totalFeatures": 13,
   "numberMatched": 13,
   "numberReturned": 13,
-  "timeStamp": "2026-12-08T02:05:30.271Z",
+  "timeStamp": "2026-12-08T18:34:39.247Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -10100,7 +10100,7 @@
   "marine_meta": {
     "source": "Shom",
     "type_name": "REGLEMENTATION_NAVIGATION_BDD_WFS:achare_polygon",
-    "generated_at": "2026-12-08T02:05:30+00:00",
+    "generated_at": "2026-12-08T18:34:39+00:00",
     "license": "Licence Ouverte 2.0"
   }
 }
