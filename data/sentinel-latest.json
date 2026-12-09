@@ -1,6 +1,6 @@
 {
   "source": "Copernicus Data Space STAC",
-  "generated_at": "2026-12-08T18:34:41+00:00",
+  "generated_at": "2026-12-09T11:30:56+00:00",
   "observations": [
     {
       "sensor": "Sentinel-2 optique",
@@ -14,13 +14,13 @@
     },
     {
       "sensor": "Sentinel-1 radar",
-      "id": "S1D_IW_GRDH_1SDV_20261207T173021_20261207T173046_005802_00B2BB_0714_COG",
-      "datetime": "2026-12-07T17:30:21.105514Z",
+      "id": "S1C_IW_GRDH_1SDV_20261208T172202_20261208T172227_010686_015604_1D56_COG",
+      "datetime": "2026-12-08T17:22:02.774912Z",
       "cloud_cover": null,
-      "platform": "sentinel-1d",
+      "platform": "sentinel-1c",
       "constellation": "sentinel-1",
-      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(7b0645b6-7384-4a68-8ad9-bedf5ba8be98)/$value",
-      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261207T173021_20261207T173046_005802_00B2BB_0714_COG"
+      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(0a84c496-f899-46ac-9c3c-567b029e774d)/$value",
+      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261208T172202_20261208T172227_010686_015604_1D56_COG"
     }
   ],
   "sentinel3_collections_available": []
