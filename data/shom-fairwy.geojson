@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": "fairwy_polygon.fid-59f4d167_1a28e38ee62_-73b9",
+      "id": "fairwy_polygon.fid--31bf6a97_1a28f227ada_6e00",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -116,7 +116,7 @@
     },
     {
       "type": "Feature",
-      "id": "fairwy_polygon.fid-59f4d167_1a28e38ee62_-73b8",
+      "id": "fairwy_polygon.fid--31bf6a97_1a28f227ada_6e01",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -205,7 +205,7 @@
     },
     {
       "type": "Feature",
-      "id": "fairwy_polygon.fid-59f4d167_1a28e38ee62_-73b7",
+      "id": "fairwy_polygon.fid--31bf6a97_1a28f227ada_6e02",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -268,7 +268,7 @@
   "totalFeatures": 3,
   "numberMatched": 3,
   "numberReturned": 3,
-  "timeStamp": "2026-12-19T12:16:48.111Z",
+  "timeStamp": "2026-12-19T17:11:44.234Z",
   "crs": {
     "type": "name",
     "properties": {
@@ -278,7 +278,7 @@
   "marine_meta": {
     "source": "Shom",
     "type_name": "REGLEMENTATION_NAVIGATION_BDD_WFS:fairwy_polygon",
-    "generated_at": "2026-12-19T12:16:48+00:00",
+    "generated_at": "2026-12-19T17:11:44+00:00",
     "license": "Licence Ouverte 2.0"
   }
 }
