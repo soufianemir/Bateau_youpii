@@ -1,16 +1,16 @@
 {
   "source": "Copernicus Data Space STAC",
-  "generated_at": "2026-12-21T05:45:22+00:00",
+  "generated_at": "2026-12-21T15:38:43+00:00",
   "observations": [
     {
       "sensor": "Sentinel-2 optique",
-      "id": "S2C_MSIL2A_20261219T103441_N0513_R108_T32TLP_20261219T120313",
-      "datetime": "2026-12-19T10:34:41.024000Z",
-      "cloud_cover": 94.62,
-      "platform": "sentinel-2c",
+      "id": "S2B_MSIL2A_20261221T102339_N0513_R065_T32TLP_20261221T141457",
+      "datetime": "2026-12-21T10:23:39.024000Z",
+      "cloud_cover": 12.65,
+      "platform": "sentinel-2b",
       "constellation": "sentinel-2",
-      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(5fa8a909-4954-42ac-91c4-cad9835091fd)/$value",
-      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261219T103441_N0513_R108_T32TLP_20261219T120313"
+      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(d5d7ffe3-229c-467c-8e1c-f6382c921a34)/$value",
+      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261221T102339_N0513_R065_T32TLP_20261221T141457"
     },
     {
       "sensor": "Sentinel-1 radar",
