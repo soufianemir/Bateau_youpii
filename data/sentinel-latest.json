@@ -1,26 +1,26 @@
 {
   "source": "Copernicus Data Space STAC",
-  "generated_at": "2026-12-31T06:30:11+00:00",
+  "generated_at": "2026-12-31T19:53:51+00:00",
   "observations": [
     {
       "sensor": "Sentinel-2 optique",
-      "id": "S2C_MSIL2A_20261229T103441_N0513_R108_T32TLP_20261229T141625",
-      "datetime": "2026-12-29T10:34:41.025000Z",
-      "cloud_cover": 3.8,
-      "platform": "sentinel-2c",
+      "id": "S2A_MSIL2A_20261231T103021_N0513_R108_T32TLP_20261231T182648",
+      "datetime": "2026-12-31T10:30:21.024000Z",
+      "cloud_cover": 19.18,
+      "platform": "sentinel-2a",
       "constellation": "sentinel-2",
-      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(c797df0f-c09b-4add-8909-2761ed8a0003)/$value",
-      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261229T103441_N0513_R108_T32TLP_20261229T141625"
+      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(250e97e7-ceb5-41d6-83ac-98f3a09a0148)/$value",
+      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20261231T103021_N0513_R108_T32TLP_20261231T182648"
     },
     {
       "sensor": "Sentinel-1 radar",
-      "id": "S1D_IW_GRDH_1SDV_20261230T054331_20261230T054404_006130_00BE1F_8177_COG",
-      "datetime": "2026-12-30T05:43:31.899885Z",
+      "id": "S1D_IW_GRDH_1SDV_20261231T173019_20261231T173044_006152_00BEE0_4FC6_COG",
+      "datetime": "2026-12-31T17:30:19.826222Z",
       "cloud_cover": null,
       "platform": "sentinel-1d",
       "constellation": "sentinel-1",
-      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(73851ac0-320b-4d4c-8a67-59e334516fac)/$value",
-      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261230T054331_20261230T054404_006130_00BE1F_8177_COG"
+      "thumbnail": "https://datahub.creodias.eu/odata/v1/Assets(4bd79aeb-a01b-4f7b-bfaa-d5110cbd2308)/$value",
+      "catalog_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261231T173019_20261231T173044_006152_00BEE0_4FC6_COG"
     }
   ],
   "sentinel3_collections_available": []
